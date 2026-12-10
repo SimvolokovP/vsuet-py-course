@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "Мастер и Маргарита",
+        "category": "Классика",
+        "amount": 200,
+        "completed": true
+    },
+    {
+        "id": 2,
+        "title": "Гарри Поттер и философский камень",
+        "category": "Фэнтези",
+        "amount": 350,
+        "completed": false
+    },
+    {
+        "id": 3,
+        "title": "Богатый папа, бедный папа",
+        "category": "Бизнес",
+        "amount": 180,
+        "completed": true
+    },
+    {
+        "id": 4,
+        "title": "Краткая история времени",
+        "category": "Научпоп",
+        "amount": 220,
+        "completed": false
+    },
+    {
+        "id": 5,
+        "title": "Сказки Пушкина",
+        "category": "Сказки",
+        "amount": 400,
+        "completed": true
+    }
+]
